@@ -1,0 +1,4 @@
+First, let's take a look at the general explanation of cache on computer science on [wiki](https://en.wikipedia.org/wiki/Cache_(computing))
+> In computing, a cache is a hardware or software component that stores data so future requests for that data can be served faster; the data stored in a cache might be the result of an earlier computation, or the duplicate of data stored elsewhere.
+
+While Python has more generic tool for caching like [lru_cache](https://docs.python.org/3/library/functools.html), the caching need for time series data has its own specificity, it is important to make the **timestamps** count in the caching framework. In the current project, this allows the user to avoid downloading completely if the data in the requested time range can already be found in the local copy, as we know the downloading can be slow and some data sources can charge you by the number of downloading you made.

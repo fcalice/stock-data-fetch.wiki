@@ -33,10 +33,10 @@ if value_a == "a":
    action_a()
    if value_b != "c":
       action_a()
-elif value_b == "b" and value_c == "d":
+if value_b == "b" and value_c == "d":
     action_b()
-elif value_c != "c":
+if value_c != "c":
     action_c()
 ```
 
-Imagine one day you are asked to add a feature on it. It's hard to figure out which case will land where. Will you enjoy working on it ?
+Imagine one day you are asked to add a feature to this. It's hard to figure out which case will land where. Will you enjoy working on it ?

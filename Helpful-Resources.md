@@ -1,4 +1,4 @@
-You can take a look if you are not familiar with some of the tools we use
+Take a look at the links below if you are not familiar with some of the tools we use
 
 ### Python
 

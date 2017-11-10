@@ -22,7 +22,7 @@ action_map = {"a": action_a, "b": action_b, "c": action_c}
 action = action_map.get(value, action_default)
 action()
 ```
-Of course, when the action of each case is more complex, you should consider polymorphism to refactor it into class.
+Of course, when the *action* of each case is more complex, you should consider polymorphism to refactor it into class.
 
 ## Inhomogeneous conditional logic and loop
 

@@ -39,4 +39,4 @@ elif value_c != "c":
     action_c()
 ```
 
-Imagine one day you are asked to add a feature on it. It's hard to figure out which case will land on where. Will you feel a pleasure to work with it ?
+Imagine one day you are asked to add a feature on it. It's hard to figure out which case will land on where. Will you enjoy working with it ?

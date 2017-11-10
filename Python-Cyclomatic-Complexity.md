@@ -5,7 +5,7 @@ To keep cyclomatic complexity low is important for other developers to understan
 
 ## Homogeneous `if ... elif ... else`
 
-As there's no `switch ... case ...` in Python as in other language, you may want to use a lot of `if` to handle similar cases. This can make the code heavy. Here is an example
+As there's no `switch ... case ...` in Python as in other languages, you may want to use a lot of `if` to handle similar cases. This can make the code heavy. Here is an example
 ```Python
 if value == "a":
     action_a()

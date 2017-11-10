@@ -31,7 +31,7 @@ This is really bad. It is better to refactor the code with [single responsibilit
 ```Python
 if value_a == "a":
    action_a()
-   if value_b ! = "c":
+   if value_b != "c":
       action_a()
 elif value_b == "b" and value_c == "d":
     action_b()

@@ -1,4 +1,4 @@
-Here's a simple introduction to how the cyclomatic complexity in computed => [Introduction to Code Metrics](http://radon.readthedocs.io/en/latest/intro.html)
+Here's a simple introduction about how the cyclomatic complexity in computed: [Introduction to Code Metrics](http://radon.readthedocs.io/en/latest/intro.html)
 
 To keep cyclomatic complexity low is important for other developers to understand and maintain your code. Generally we try to write short functions with single responsibility to avoid high CC. When you have a function too complicated, you can consider if it is one of the following scenarios.
 

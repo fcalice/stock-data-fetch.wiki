@@ -26,7 +26,7 @@ Of course, when the action of each case is more complex, you should consider pol
 
 ## Inhomogeneous conditional logic and loop
 
-This is really bad. It is better to refactor the code with [single responsibility principle](http://www.oodesign.com/single-responsibility-principle.html). Be nice and consider other people who will read and maintain such code later. Take the following piece of code as an example
+This is really bad. It is better to refactor the code with [single responsibility principle](http://www.oodesign.com/single-responsibility-principle.html). Be nice and think about other people who will read and maintain such code later. Take the following piece of code as an example
 
 ```Python
 if value_a == "a":

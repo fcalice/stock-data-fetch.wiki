@@ -37,6 +37,6 @@ if value_b == "b" and value_c == "d":
 if value_c != "c":
     action_c()
 ```
-This is really bad. The work flow is hard to follow. It is difficult to figure out which case will land where. You'd better to refactor the code with [single responsibility principle](http://www.oodesign.com/single-responsibility-principle.html). Be nice and thoughtful to people who will read and maintain your code later. 
+This is really bad. The work flow is hard to follow. It is difficult to figure out which case will land where. You'd better refactor the code with [single responsibility principle](http://www.oodesign.com/single-responsibility-principle.html). Be nice and thoughtful to people who will read and maintain your code later. 
 
 Imagine one day you are asked to add a feature to this code. Will you enjoy working on it ?
